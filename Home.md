@@ -5,7 +5,7 @@
 * multi-tasking
 * multi-platform (portability was part of the design)
 
-![unix history](https:)
+![unix history](https://github.com/ra359/unix/blob/main/unix_history.png)
 * Unix is important, ubiquitous
 * today unix is used for everything from small embedded systems to big servers
   * Alexa use Fire OS which is based on Android which is a Linux o/s
