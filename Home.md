@@ -65,7 +65,7 @@
 
 ### Filesystem layout
 
-![unix filesystem](https://git.yale.edu/Library-ESS/interns/blob/master/unix-filesystem.png)
+![unix filesystem](https://github.com/ra359/unix/blob/main/unix-filesystem.png)
 
 ### Navigating the filesystem
 * `cd` change directory
