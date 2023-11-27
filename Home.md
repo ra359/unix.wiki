@@ -58,7 +58,7 @@
 * additional storage is mounted below "/"
 * list files with shell command `ls`
 
-![file perms](https://)
+![file perms](https://github.com/ra359/unix/blob/main/file-permissions.png)
 
 * owner/group
   * all files have read/write/execute permissions for user/group/other
