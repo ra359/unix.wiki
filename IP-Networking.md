@@ -44,7 +44,19 @@
   - Data generated at this layer is added to what came from L6/L7 then sent to the L4 (Transport)
   - `netstat -an` or `ss -an` shows current connections/sessions
 
-  ### Layer 4 - Transport
+### Layer 4 - Transport
+  - Data is encapsulated in a TCP segment or a UDP datagram
+  - Large data is chopped up into smaller parts - a process called segmentation
+  - A sequence number is embedded in each segment so the receiving system knows how to re-assemble the segments
+  - _No segmentation_ in UDP but the data might be chopped up into parts at Layer 3 via fragmentation
+  - Both TCP and UDP use _port numbers_: source and destination
+  - Ports correspond with a program/service on the server-side
+    - TCP examples: HTTP/80, SMTP/25, HTTP/80, HTTPS/443
+    - UDP examples: DNS/53, DHCP/67, NTP/123
+  - TCP segments and UDP datagrams start with a header. Header+data are sent to L3
+
+   ```    ssh_client:43904 --> ssh_server:22```
+
 
 
 
