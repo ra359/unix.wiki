@@ -18,3 +18,13 @@
 | Layer 1 | Physical     |                                                                    |
 +---------+--------------+--------------------------------------------------------------------+
 ```
+
+### Layer 7 - Application
+  - programs that initiate network traffic or receives it
+  - APIs (Application Program Interfaces) live in L7
+  - DNS, DHCP, IMAP, SMTP, LDAP, HTTP, HTTPS, SNMP,...
+  - L7 prepares traffic that is sent or received
+
+
+
+
