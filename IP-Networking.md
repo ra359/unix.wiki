@@ -81,6 +81,7 @@
     MAC is burned into read-only mem (ROM chip).
 
   - Examples of data link protocols are Ethernet (copper/fiber IEEE 802.3), WiFi (IEEE 802.11), ATM, and Frame Relay
+  -  Inter-network routing and global addressing are higher-layer functions - this allowa data-link protocols to focus on local delivery, addressing, and media arbitration.
 
 
 
