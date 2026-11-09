@@ -69,7 +69,7 @@ Where PDU is Protocol Data Unit for the layer.
   - The IP header generated at L3 encapsulates the data layer that came from the 4 layers above (including TCP or UDP headers) and sends it to L2
 
 ### Layer 2 - Data Link
-  - transfers data between nodes on a network segment (acrosss a physical layer)
+  - transfers data between nodes on a physical network link
   - also provides the means to detect and correct errors that may occur at the physical layer
   - concerned with the local delivery of _frames_ between nodes on a local network (frames do _not_ cross the boundaries of the local network)
   - inter-network routing and global addressing (IPs) exist on higher layers
@@ -77,6 +77,12 @@ Where PDU is Protocol Data Unit for the layer.
   - L2 is where media arbitration occurs when multiple devices/programs are using the medium simultaneously - can detect and recover from collisions, or provide mechanisms to reduce or prevent them
   - L2 is _not_ concerned about the final destination, next-hop only
   - Examples of data link protocols are Ethernet (copper/fiber IEEE 802.3), WiFi (IEEE 802.11), ATM, and Frame Relay
+  - L2 is independent of the physical layer (L1)
+  - The Data Link layer/L2 responds to service requests from the Network layer/L3
+  - In turn L2 issues service requests to the Physical layer/L1
+  - many Data Link protocols do not have acks for successful frame reception/acceptance, may not perform checks for transmission errors either instead leaving that up to protocols in higher layers
+  - the frame header contains the src/dst MAC addresses - which device originated the frame and which devies is expected to receive and process it
+  - 
 
 
   - delivers frames between nodes on the same network
