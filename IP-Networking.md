@@ -68,6 +68,7 @@
   - The IP header generated at L3 encapsulates the data layer that came from the 4 layers above (including TCP or UDP headers) and sends it to L2
 
 ### Layer 2 - Data Link
+  - delivers frames between nodes on the same network
   - L2 includes the NIC, MAC address, frame and switch
   - Container type is called a _frame_
   - It is the only layer in the OSI model that contains sub-layers
