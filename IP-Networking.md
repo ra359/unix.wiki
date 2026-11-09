@@ -7,7 +7,7 @@
 |         |              | DNS/DHCP/FTP/SMTP/SSH/LDAP/HTTP/HTTPS/...                         |
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 6 | Presentation | compression/encryption, no modern protocols operate at L6         |
-+---------+--------------+--------------------------------------------------------------------+
++---------+--------------+-------------------------------------------------------------------+
 | Layer 5 | Session      | sockets, establish/maintain/terminate connections between systems |
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 4 | Transport    | TCP segment/UDP datagram                                          |
@@ -39,6 +39,12 @@
     - the Layer 4 protocol used: TCP or UDP
   - IP addresses exist in L3
   - TCP or UDP ports exist in L4
+  - At L5, all of these items are aggregated to connect a client program to a server program between 2 hosts
+  - An operating system can manage many simultaneous connections to many other systems (L5)
+  - Data generated at this layer is added to what came from L6/L7 then sent to the L4 (Transport)
+  - `netstat -an` or `ss -an` shows current connections/sessions
+
+  ### Layer 4 - Transport
 
 
 
