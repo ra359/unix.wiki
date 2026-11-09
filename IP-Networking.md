@@ -63,8 +63,22 @@
   - L3 packets are addressed so that they can go from one network to another
   - The addressing protocol in this layer is called IP (Internet Protocol)
   - Each device on a network get a unique IP address
-  - An IP address is a _logical address_ assigned by software as oposed to a _physical address_ (MAC addr in L2) which is assigned by the hardware manufacturer
+  - An IP address is a _logical address_ assigned by software as opposed to a _physical address_ (MAC addr in L2) which is assigned by the hardware manufacturer
   - IPv4 addresses are 32-bits typically represented as (4) 8-bit numbers
+  - The IP header generated at L3 encapsulates the data layer that came from the 4 layers above (including TCP or UDP headers) and sends it to L2
+
+### Layer 2 - Data Link
+  - L2 includes the NIC, MAC address, frame and switch
+  - Container type is called a _frame_
+  - It is the only layer in the OSI model that contains sub-layers
+    - xxx
+    - xxx
+  - The NIC (Network Interface Card)
+    each device on a network needs a unique identifier - the MAC address
+    Media Access Control addr
+    Every manufacturer has their own block of MACs to burn into their NICs (assigned by IEEE)
+    MAC is burned into read-only mem (ROM chip).
+
 
 
 
