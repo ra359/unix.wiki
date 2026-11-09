@@ -82,8 +82,15 @@ Where PDU is Protocol Data Unit for the layer.
   - In turn L2 issues service requests to the Physical layer/L1
   - many Data Link protocols do not have acks for successful frame reception/acceptance, may not perform checks for transmission errors either instead leaving that up to protocols in higher layers
   - the frame header contains the src/dst MAC addresses - which device originated the frame and which devies is expected to receive and process it
-  - 
-
+  - The data link layer is often divided into two sublayers:
+    - Logical Link Control/LLC
+      - multiplexes protocols running at the top of the data link layer
+      - optionally provides flow control, acknowledgement and error notification
+      - provides addressing and control of the data link
+      - specifies which mechanisms are to be used for addressing stations over the transmission medium and for controling the data exchanged between the two devices
+    - Media Access Control/MAC
+      - sublayer that determines who is allowed to access the media at any one time (via CMSA/CD)
+      - performs frame synchronization, which determines the start and end of each frame of data in the transmission bitstream
 
   - delivers frames between nodes on the same network
   - L2 includes the NIC, MAC address, frame and switch
