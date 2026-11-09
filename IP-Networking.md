@@ -3,7 +3,8 @@
 
 ```
 +---------+--------------+--------------------------------------------------------------------+
-| Layer 7 | Application  | DNS DHCP APIs IMAP SMTP FTP HTTP LDAP SNMP SMB                     |
+| Layer 7 | Application  | network-related programs that send/rcv traffic                     |
+|         |              | DNS/DHCP/FTP/SMTP/SSH/LDAP/HTTP/HTTPS/...                          |
 +---------+--------------+--------------------------------------------------------------------+
 | Layer 6 | Presentation | compression/encryption, no modern protocols operate at L6          |
 +---------+--------------+--------------------------------------------------------------------+
