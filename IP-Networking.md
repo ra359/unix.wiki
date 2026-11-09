@@ -36,7 +36,8 @@
     - IP addresses of each host
     - the source port and destination port (a Layer 4 number that identifies a program/service)
     - the Layer 4 protocol used: TCP or UDP
-  -  IP addresses exist in L3, TCP or UDP ports exist in L4
+  - IP addresses exist in L3
+  - TCP or UDP ports exist in L4
 
 
 
