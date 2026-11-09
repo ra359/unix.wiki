@@ -80,6 +80,7 @@
     Every manufacturer has their own block of MACs to burn into their NICs (assigned by IEEE)
     MAC is burned into read-only mem (ROM chip).
 
+  - the protocols of the data link layer respond to service requests from the network layer, and perform their function by issuing service requests to the physical layer
   - Examples of data link protocols are Ethernet (copper/fiber IEEE 802.3), WiFi (IEEE 802.11), ATM, and Frame Relay
   -  Inter-network routing and global addressing are higher-layer functions - this allowa data-link protocols to focus on local delivery, addressing, and media arbitration
   - data link layer is analogous to a neighborhood traffic cop; it endeavors to arbitrate between parties contending for access to a medium, without concern for their ultimate destination
