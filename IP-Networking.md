@@ -71,8 +71,12 @@ Where PDU is Protocol Data Unit for the layer.
 ### Layer 2 - Data Link
   - transfers data between nodes on a network segment (acrosss a physical layer)
   - also provides the means to detect and correct errors that may occur at the physical layer
-  - concerned with the local delivery of _frames_ between nodes on the same level of the network (local network)
-  - 
+  - concerned with the local delivery of _frames_ between nodes on a local network (frames do _not_ cross the boundaries of the local network)
+  - inter-network routing and global addressing (IPs) exist on higher layers
+  - data-link protocols to focus on local delivery using MAC addresses
+  - L2 is where media arbitration occurs when multiple devices/programs are using the medium simultaneously - can detect and recover from collisions, or provide mechanisms to reduce or prevent them
+  - L2 is _not_ concerned about the final destination, next-hop only
+  - Examples of data link protocols are Ethernet (copper/fiber IEEE 802.3), WiFi (IEEE 802.11), ATM, and Frame Relay
 
 
   - delivers frames between nodes on the same network
