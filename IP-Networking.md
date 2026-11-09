@@ -10,15 +10,16 @@
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 5 | Session      | sockets, establish/maintain/terminate connections between systems |
 +---------+--------------+-------------------------------------------------------------------+
-| Layer 4 | Transport    | uses TCP segments or UDP datagrams                                |
+| Layer 4 | Transport    | PDU: TCP segments or UDP datagrams                                |
 +---------+--------------+-------------------------------------------------------------------+
-| Layer 3 | Network      | uses packets                                                      |
+| Layer 3 | Network      | PDU: packets                                                      |
 +---------+--------------+-------------------------------------------------------------------+
-| Layer 2 | Data Link    | uses frames                                                       |
+| Layer 2 | Data Link    | PDU: frames                                                       |
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 1 | Physical     |                                                                    |
 +---------+--------------+--------------------------------------------------------------------+
 ```
+Where PDU is Protocol Data Unit for the layer.
 
 ### Layer 7 - Application
   - programs that initiate network traffic or receives it
@@ -68,6 +69,12 @@
   - The IP header generated at L3 encapsulates the data layer that came from the 4 layers above (including TCP or UDP headers) and sends it to L2
 
 ### Layer 2 - Data Link
+  - transfers data between nodes on a network segment (acrosss a physical layer)
+  - also provides the means to detect and correct errors that may occur at the physical layer
+  - concerned with the local delivery of _frames_ between nodes on the same level of the network (local network)
+  - 
+
+
   - delivers frames between nodes on the same network
   - L2 includes the NIC, MAC address, frame and switch
   - Container type is called a _frame_
