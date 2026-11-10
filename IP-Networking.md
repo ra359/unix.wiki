@@ -21,7 +21,8 @@
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 3 | Network      | PDU=packets; IP addressing, routing                               |
 +---------+--------------+-------------------------------------------------------------------+
-| Layer 2 | Data Link    | PDU=frames; Ethernet, Bluetooth, WiFi (802.11), PPP, Frame Relay  |
+| Layer 2 | Data Link    | PDU=frames; MAC addressing; Ethernet, Bluetooth, WiFi (802.11),   |
+|         |              | PPP, Frame Relay,Token Ring, FDDI                                 |
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 1 | Physical     | NIC card, cabling, WiFi card, WAP,...                             |
 +---------+--------------+-------------------------------------------------------------------+
