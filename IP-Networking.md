@@ -128,6 +128,10 @@ Where PDU is Protocol Data Unit for the layer.
     - if you have more than (2) devices, you need a hub or switch
       - hub: all traffic visible to all devices
       - switch: only dst receives the traffic (aside from initial ARP lookup which is cached on the switch)
+    - L1 has no Media Access Control, collisions are almost guaranteed, no collision detection (L1 is "dumb")
+      - everything is re-transmitted to everything, even collisions (L1 has one broadcast and one collision domain)
+      - do not scale well
+    - for L1 to be useful we need to L2
 
 
 
