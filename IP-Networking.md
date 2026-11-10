@@ -1,6 +1,11 @@
 # Networking Concepts and Protocols
-## The OSI Model and Number Systems
+  - Local networking - Ethernet
+  - Routing - getting beyond your LAN
+  - Segmenting, Ports and Sessions
+  - Applications
+  - The 7-Layer OSI Model
 
+## The OSI Model and Number Systems
 ```
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 7 | Application  | network-related programs that send/rcv traffic                    |
