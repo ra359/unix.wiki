@@ -122,7 +122,7 @@ Where PDU is Protocol Data Unit for the layer.
     - physical _shared_ medium
     - _standards_ for transmitting and receiving data on the medium
     - no access control
-    - no uniquely identified devices
+    - no uniquely identified devices (everything is broadcasted/transmitted on the physical medum)
   - simplest example: 2 PC NICs connected to each other with an ethernet cable
   - Physical layer standards (specifications) - define how to transmit and receive raw bit streams (ones and zeroes)
     - copper: electrical signals
