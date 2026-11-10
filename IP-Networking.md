@@ -59,8 +59,8 @@ Where PDU is Protocol Data Unit for the layer.
         ssh_client:43904 --> ssh_server:22
 
 ### Layer 3 - Network
-  - L3 uses a container similar to TCP _segments_ and UDP _datagrams_
-  - at L4, these header/data combinations are called _packets_
+  - L4 uses a container/PDU similar to TCP _segments_ and UDP _datagrams_
+  - at L3, these header/data combinations are called _packets_
   - L3 packets are addressed so that they can go from one network to another
   - The addressing protocol in this layer is called IP (Internet Protocol)
   - Each device on a network get a unique IP address
