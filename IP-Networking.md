@@ -10,14 +10,14 @@
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 5 | Session      | sockets, establish/maintain/terminate connections between systems |
 +---------+--------------+-------------------------------------------------------------------+
-| Layer 4 | Transport    | PDU: TCP segments or UDP datagrams                                |
+| Layer 4 | Transport    | PDU=TCP segments or UDP datagrams                                 |
 +---------+--------------+-------------------------------------------------------------------+
-| Layer 3 | Network      | PDU: packets                                                      |
+| Layer 3 | Network      | PDU=packets; IP addressing, routing                               |
 +---------+--------------+-------------------------------------------------------------------+
-| Layer 2 | Data Link    | PDU: frames                                                       |
+| Layer 2 | Data Link    | PDU=frames                                                        |
 +---------+--------------+-------------------------------------------------------------------+
-| Layer 1 | Physical     |                                                                    |
-+---------+--------------+--------------------------------------------------------------------+
+| Layer 1 | Physical     |                                                                   |
++---------+--------------+-------------------------------------------------------------------+
 ```
 Where PDU is Protocol Data Unit for the layer.
 
