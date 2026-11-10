@@ -10,7 +10,7 @@
 ## The OSI Model
 ```
 +---------+--------------+-------------------------------------------------------------------+
-| Layer 7 | Application  | network-related programs that send/rcv traffic                    |
+| Layer 7 | Application  | network-related programs (web browser,...) that send/rcv traffic  |
 |         |              | DNS/DHCP/FTP/SMTP/SSH/LDAP/HTTP/HTTPS/...                         |
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 6 | Presentation | compression/encryption, no modern protocols operate at L6         |
