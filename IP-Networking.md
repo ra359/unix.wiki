@@ -23,7 +23,7 @@
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 2 | Data Link    | PDU=frames                                                        |
 +---------+--------------+-------------------------------------------------------------------+
-| Layer 1 | Physical     |                                                                   |
+| Layer 1 | Physical     | NIC card, cabling, WiFi card, WAP,...                             |
 +---------+--------------+-------------------------------------------------------------------+
 ```
 Where PDU is Protocol Data Unit for the layer.
@@ -116,6 +116,15 @@ Where PDU is Protocol Data Unit for the layer.
   -  Inter-network routing and global addressing are higher-layer functions - this allowa data-link protocols to focus on local delivery, addressing, and media arbitration
   - data link layer is analogous to a neighborhood traffic cop; it endeavors to arbitrate between parties contending for access to a medium, without concern for their ultimate destination
   - When devices attempt to use a medium simultaneously, frame collisions occur. Data-link protocols specify how devices detect and recover from such collisions, and may provide mechanisms to reduce or prevent them
+
+### Layer 1 - Physical
+  - simplest example: 2 PC NICs connected to each other with an ethernet cable
+  - Physical layer standards (specifications) - define how to transmit and receive raw bit streams (ones and zeroes)
+    - copper: electrical signals
+    - fibre: light signals
+    - WiFi: radio waves
+    - in each type, things like voltage levels, timings, data rates, max distances, connector types, etc are all defined in the specifications
+    - on an ethernet cable, a binary 1 might be +5V and a binary 0 is -5V
 
 
 
