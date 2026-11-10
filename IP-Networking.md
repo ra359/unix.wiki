@@ -5,7 +5,7 @@
   - Applications
   - The 7-Layer OSI Model
 
-## The OSI Model and Number Systems
+## The OSI Model
 ```
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 7 | Application  | network-related programs that send/rcv traffic                    |
