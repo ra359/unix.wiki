@@ -3,7 +3,9 @@
   - Routing - getting beyond your LAN
   - Segmenting, Ports and Sessions
   - Applications
-  - The 7-Layer OSI Model
+  - The 7-Layer OSI Model (aka the Networking Stack, every device uses this)
+    - Media Layers: L1-L3 - how data is moved from point A to point B
+    - Host Layers: L4-L7 - how the data is chopped up and re-assembled for transport and how it is formatted so both sides of the connection can grok the data
 
 ## The OSI Model
 ```
