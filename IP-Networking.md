@@ -21,7 +21,7 @@
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 3 | Network      | PDU=packets; IP addressing, routing                               |
 +---------+--------------+-------------------------------------------------------------------+
-| Layer 2 | Data Link    | PDU=frames                                                        |
+| Layer 2 | Data Link    | PDU=frames; Ethernet, Bluetooth, WiFi (802.11), PPP, Frame Relay  |
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 1 | Physical     | NIC card, cabling, WiFi card, WAP,...                             |
 +---------+--------------+-------------------------------------------------------------------+
@@ -76,6 +76,13 @@ Where PDU is Protocol Data Unit for the layer.
   - The IP header generated at L3 encapsulates the data layer that came from the 4 layers above (including TCP or UDP headers) and sends it to L2
 
 ### Layer 2 - Data Link
+  - requires a functional L1 network
+  - operates over different type of L1 networks, provides the same capabilities over copper/fiber/wifi
+  - we will focus on Ethernet
+
+  - Ethernet primarily operates at OSI Layer 2 (Data Link layer). Its physical signaling - cables, electrical or optical signals, and connectors - is Layer 1
+
+
   - transfers data between nodes on a physical network link
   - also provides the means to detect and correct errors that may occur at the physical layer
   - concerned with the local delivery of _frames_ between nodes on a local network (frames do _not_ cross the boundaries of the local network)
@@ -83,7 +90,7 @@ Where PDU is Protocol Data Unit for the layer.
   - data-link protocols to focus on local delivery using MAC addresses
   - L2 is where media arbitration occurs when multiple devices/programs are using the medium simultaneously - can detect and recover from collisions, or provide mechanisms to reduce or prevent them
   - L2 is _not_ concerned about the final destination, next-hop only
-  - Examples of data link protocols are Ethernet (copper/fiber IEEE 802.3), WiFi (IEEE 802.11), ATM, and Frame Relay
+  - Examples of data link protocols are Ethernet (copper/fiber IEEE 802.3), WiFi (IEEE 802.11), ATM, Frame Relay, PPP
   - L2 is independent of the physical layer (L1)
   - The Data Link layer/L2 responds to service requests from the Network layer/L3
   - In turn L2 issues service requests to the Physical layer/L1
