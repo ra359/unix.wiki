@@ -118,6 +118,11 @@ Where PDU is Protocol Data Unit for the layer.
   - When devices attempt to use a medium simultaneously, frame collisions occur. Data-link protocols specify how devices detect and recover from such collisions, and may provide mechanisms to reduce or prevent them
 
 ### Layer 1 - Physical
+  - Overview
+    - physical _shared_ medium
+    - _standards_ for transmitting and receiving data on the medium
+    - no access control
+    - no uniquely identified devices
   - simplest example: 2 PC NICs connected to each other with an ethernet cable
   - Physical layer standards (specifications) - define how to transmit and receive raw bit streams (ones and zeroes)
     - copper: electrical signals
