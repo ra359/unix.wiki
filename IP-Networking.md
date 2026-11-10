@@ -124,7 +124,11 @@ Where PDU is Protocol Data Unit for the layer.
     - fibre: light signals
     - WiFi: radio waves
     - in each type, things like voltage levels, timings, data rates, max distances, connector types, etc are all defined in the specifications
-    - on an ethernet cable, a binary 1 might be +5V and a binary 0 is -5V
+    - on an ethernet cable, a binary 1 might be +5V while a binary 0 is -5V
+    - if you have more than (2) devices, you need a hub or switch
+      - hub: all traffic visible to all devices
+      - switch: only dst receives the traffic (aside from initial ARP lookup which is cached on the switch)
+
 
 
 
