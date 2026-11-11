@@ -90,6 +90,13 @@ Where PDU is Protocol Data Unit for the layer.
   - An ethernet frame is composed of parts:
     1. Preamble: 56 bits total, first 8 bits are the SFD (Start Frame Delimiter)
 
+```
++----------+--------+-------------+---------+---------+------------------+--------+
+| Preamble |   SFD  | Destination | Source  |  Type   | Data and padding |  FCS   |
+| 7 bytes  | 1 byte |   6 bytes   | 6 bytes | 2 bytes |    46-1500 bytes | 1 byte |
++----------+--------+-------------+---------+---------+------------------+--------+
+```
+
   - Ethernet primarily operates at OSI Layer 2 (Data Link layer). Its physical signaling - cables, electrical or optical signals, and connectors - are Layer 1
 
 
