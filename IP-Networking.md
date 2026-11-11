@@ -79,9 +79,18 @@ Where PDU is Protocol Data Unit for the layer.
 ### Layer 2 - Data Link
   - requires a functional L1 network
   - operates over different type of L1 networks, provides the same capabilities over copper/fiber/wifi
-  - we will focus on Ethernet (vs 
+  - we will focus on Ethernet (there are other protocols/standards in L2)
+  - L2 uses _FRAMES_ - format for sending data over a L2 network
+  - L2 also uses MAC addresses - unique 48-bit hardware value for each device on a network
+    - not assigned by software, they are assigned by the manufacturer of the NIC
+    - first 24 bits are the OUI: Organizationally Unique Identifier
+    - second 24 bits: NIC-specific, makes MAC addr globally unique
+  - each L2 ethernet frame is transmitted to the shared physical medium by L1 (L1 converts the data to voltages, RF or light)
+  - L2 provides frames, L1 handles physical transmittion and reception
+  - An ethernet frame is composed of parts:
+    1. Preamble: 56 bits total, first 8 bits are the SFD (Start Frame Delimiter)
 
-  - Ethernet primarily operates at OSI Layer 2 (Data Link layer). Its physical signaling - cables, electrical or optical signals, and connectors - is Layer 1
+  - Ethernet primarily operates at OSI Layer 2 (Data Link layer). Its physical signaling - cables, electrical or optical signals, and connectors - are Layer 1
 
 
   - transfers data between nodes on a physical network link
