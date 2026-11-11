@@ -7,6 +7,12 @@
     - Media Layers: L1-L3 - how data is moved from point A to point B
     - Host Layers: L4-L7 - how the data is chopped up and re-assembled for transport and how it is formatted so both sides of the connection can grok the data
 
+## Binary Numbers
+  - ones and zeroes
+  - a _bit_ is a single 1 or 0
+  - a _byte_ is eight bits
+  - decimal vs binary (show/talk about this)
+
 ## The OSI Model
 ```
 +---------+--------------+-------------------------------------------------------------------+
