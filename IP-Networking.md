@@ -88,13 +88,19 @@ Where PDU is Protocol Data Unit for the layer.
   - each L2 ethernet frame is transmitted to the shared physical medium by L1 (L1 converts the data to voltages, RF or light)
   - L2 provides frames, L1 handles physical transmittion and reception
   - An ethernet frame is composed of parts:
-    1. Preamble: 56 bits total, first 8 bits are the SFD (Start Frame Delimiter)
+    1. Preamble: synchronization signal
+    2. SFD: marks the start of a frame
+    3. Destination MAC addr: recipient's addr
+    4. Source MAC addr:  sender's addr
+    5. Type/Lengh: Protocol type or data length
+    6. Data/Payload: actual data being transmitted
+    7. Frame Check Sequence (FCS): CRC error detection code (checksum)
 
 ```
-+----------+--------+-------------+---------+---------+------------------+--------+
-| Preamble |   SFD  | Destination | Source  |  Type   | Data and padding |  FCS   |
-| 7 bytes  | 1 byte |   6 bytes   | 6 bytes | 2 bytes |    46-1500 bytes | 1 byte |
-+----------+--------+-------------+---------+---------+------------------+--------+
++----------+--------+-------------+---------+---------+------------------+---------+
+| Preamble |   SFD  | Destination | Source  |  Type   | Data and padding |   FCS   |
+| 7 bytes  | 1 byte |   6 bytes   | 6 bytes | 2 bytes |   46-1500 bytes  | 4 bytes |
++----------+--------+-------------+---------+---------+------------------+---------+
 ```
 
   - Ethernet primarily operates at OSI Layer 2 (Data Link layer). Its physical signaling - cables, electrical or optical signals, and connectors - are Layer 1
