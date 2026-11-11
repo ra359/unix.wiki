@@ -10,7 +10,7 @@
 ## Binary Numbers
   - ones and zeroes
   - a _bit_ is a single 1 or 0
-  - a _byte_ is eight bits - ```10010101``` 
+  - a _byte_ is eight bits, for example: ```10010101``` 
   - decimal vs binary (show/talk about this)
 
 ## The OSI Model
@@ -97,6 +97,7 @@ Where PDU is Protocol Data Unit for the layer.
     1. Preamble: synchronization signal; a 7-byte field consisting of alternating 1s and 0s (10101010 pattern repeated). It serves as a wake-up call for receiving devices, alerting them that a frame is about to arrive.
 ```10101010 10101010 10101010 10101010 10101010 10101010 10101010```
     2. SFD: marks the start of a frame; 1-byte field with the pattern ```10101011```. Notice the last two bits are 11 instead of 10—this breaks the pattern and signals "the actual frame starts now!"
+       - the Preamble and SFD total 8 bytes and are sometimes considered part of the physical layer rather than the frame itself
     3. Destination MAC addr: recipient's addr
     4. Source MAC addr:  sender's addr
     5. Type/Lengh: Protocol type or data length
