@@ -87,9 +87,10 @@ Where PDU is Protocol Data Unit for the layer.
     - second 24 bits: NIC-specific, makes MAC addr globally unique
   - each L2 ethernet frame is transmitted to the shared physical medium by L1 (L1 converts the data to voltages, RF or light)
   - L2 provides frames, L1 handles physical transmittion and reception
-  - An ethernet frame is composed of parts:
-    1. Preamble: synchronization signal
-    2. SFD: marks the start of a frame
+  - An ethernet frame structure:
+    1. Preamble: synchronization signal; a 7-byte field consisting of alternating 1s and 0s (10101010 pattern repeated). It serves as a wake-up call for receiving devices, alerting them that a frame is about to arrive.
+```10101010 10101010 10101010 10101010 10101010 10101010 10101010```
+    2. SFD: marks the start of a frame; 1-byte field with the pattern ```10101011```. Notice the last two bits are 11 instead of 10—this breaks the pattern and signals "the actual frame starts now!"
     3. Destination MAC addr: recipient's addr
     4. Source MAC addr:  sender's addr
     5. Type/Lengh: Protocol type or data length
