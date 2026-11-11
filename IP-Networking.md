@@ -87,7 +87,8 @@ Where PDU is Protocol Data Unit for the layer.
   - operates over different type of L1 networks, provides the same capabilities over copper/fiber/wifi
   - data link protocols include Ethernet (copper/fiber IEEE 802.3), WiFi (IEEE 802.11), ATM, and Frame Relay
   - we will focus on Ethernet (there are other protocols/standards in L2)
-  - Ethernet primarily operates at OSI Layer 2 (Data Link layer). Its physical signaling - cables, electrical or optical signals, and connectors - are Layer 1
+  - Ethernet primarily operates at L2. Its physical signaling - cables, electrical or optical signals, and connectors - are L1
+  - LTE (cell phone) has components in L1, L2 and L3.
   - L2 uses _FRAMES_ - format for sending data over a L2 network
   - L2 also uses MAC addresses - unique 48-bit hardware value for each device on a network
     - not assigned by software, they are assigned by the manufacturer of the NIC
@@ -107,10 +108,14 @@ Where PDU is Protocol Data Unit for the layer.
     7. Frame Check Sequence (FCS): CRC error detection code (checksum)
 
 ```
-+----------+--------+-------------+---------+---------+------------------+---------+
-| Preamble |   SFD  | Destination | Source  |  Type   | Data and padding |   FCS   |
-| 7 bytes  | 1 byte |   6 bytes   | 6 bytes | 2 bytes |   46-1500 bytes  | 4 bytes |
-+----------+--------+-------------+---------+---------+------------------+---------+
++-------------------+--------------------------------------------------------------+-----------------------+
+|                   |              Layer 2 Ethernet Frame                          |                       |
++----------+--------+-------------+---------+---------+------------------+---------+-----------------------+
+| Preamble |   SFD  |   MAC Dst   | MAC Src | Eth Type| Data and padding |   FCS   | Interpacket Gap (IPG) |
+| 7 bytes  | 1 byte |   6 bytes   | 6 bytes | 2 bytes |   46-1500 bytes  | 4 bytes |       12 bytes        |
++----------+--------+-------------+---------+---------+------------------+---------+-----------------------+
+|                                   Layer 1 Ethernet Frame                                                 |
++-------------------+--------------------------------------------------------------+-----------------------+
 ```
 
 
