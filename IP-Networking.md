@@ -79,7 +79,7 @@ Where PDU is Protocol Data Unit for the layer.
 ### Layer 2 - Data Link
   - requires a functional L1 network
   - operates over different type of L1 networks, provides the same capabilities over copper/fiber/wifi
-  - we will focus on Ethernet
+  - we will focus on Ethernet (vs 
 
   - Ethernet primarily operates at OSI Layer 2 (Data Link layer). Its physical signaling - cables, electrical or optical signals, and connectors - is Layer 1
 
