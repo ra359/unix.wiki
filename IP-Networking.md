@@ -10,7 +10,7 @@
 ## Binary Numbers
   - ones and zeroes
   - a _bit_ is a single 1 or 0
-  - a _byte_ is eight bits
+  - a _byte_ is eight bits - ```10010101``` 
   - decimal vs binary (show/talk about this)
 
 ## The OSI Model
