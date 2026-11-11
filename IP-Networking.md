@@ -76,7 +76,7 @@ Where PDU is Protocol Data Unit for the layer.
   - L4 uses a container/PDU similar to TCP _segments_ and UDP _datagrams_
   - at L3, these header/data combinations are called _packets_
   - L3 packets are addressed so that they can go from one network to another
-  - The addressing protocol in this layer is called IP (Internet Protocol)
+  - The addressing protocol in L3 is called IP (Internet Protocol)
   - Each device on a network get a unique IP address
   - An IP address is a _logical address_ assigned by software as opposed to a _physical address_ (MAC addr in L2) which is assigned by the hardware manufacturer
   - IPv4 addresses are 32-bits typically represented as (4) 8-bit numbers
@@ -86,6 +86,7 @@ Where PDU is Protocol Data Unit for the layer.
   - requires a functional L1 network
   - operates over different type of L1 networks, provides the same capabilities over copper/fiber/wifi
   - we will focus on Ethernet (there are other protocols/standards in L2)
+  - Ethernet primarily operates at OSI Layer 2 (Data Link layer). Its physical signaling - cables, electrical or optical signals, and connectors - are Layer 1
   - L2 uses _FRAMES_ - format for sending data over a L2 network
   - L2 also uses MAC addresses - unique 48-bit hardware value for each device on a network
     - not assigned by software, they are assigned by the manufacturer of the NIC
