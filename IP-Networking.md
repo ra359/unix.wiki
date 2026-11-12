@@ -181,6 +181,13 @@ Where PDU is Protocol Data Unit for the layer.
       - do not scale well
     - for L1 to be useful we need to L2
 
+### tcpdump notes
+  - The preamble and the 8-bit Start Frame Delimiter (SFD) are stripped away at the physical layer by the Network Interface Card (NIC) hardware before the frame is ever passed up to the operating system's kernel or packet capture libraries like libpcap (which tcpdump uses).
+  - Physical Layer Function: The 7-byte (56-bit) preamble consists of alternating 1s and 0s (10101010...). Its sole purpose is to allow the receiving NIC's clock to synchronize with the incoming signal on the wire.
+  - Hardware Stripping: Once the NIC detects the Start Frame Delimiter (10101011) right after the preamble, it knows actual data is beginning. The NIC discards both the preamble and SFD, checks the Frame Check Sequence (FCS) at the end of the frame, and copies only the remaining Ethernet frame into system memory.
+  - Capture Point: tcpdump operates at the OS level, intercepting packets as they move between the NIC driver and the network stack. By the time tcpdump sees a packet, the first bytes available are the Destination MAC Address (the start of the Layer 2 Ethernet header).
+  -  By default, the 4-byte FCS/CRC trailer at the very end of the frame is also stripped by most NICs before tcpdump sees it, though some specialized cards and driver settings can pass the FCS through.
+
 
 
 
