@@ -27,7 +27,7 @@
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 3 | Network      | PDU=packets; IP addressing, routing                               |
 +---------+--------------+-------------------------------------------------------------------+
-| Layer 2 | Data Link    | PDU=frames; MAC addresses                                         |
+| Layer 2 | Data Link    | PDU=frames; MAC addresses; CMSA/CD                                |
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 1 | Physical     | NIC card, cabling, WiFi card, WAP,...                             |
 +---------+--------------+-------------------------------------------------------------------+
@@ -113,6 +113,18 @@ Where PDU is Protocol Data Unit for the layer.
     7. Frame Check Sequence (FCS): used to identify errors in a frame; CRC error detection code (checksum)
   - CMSA/CD: Carrier Sense Multiple Access with Collision Detection
     - NIC checks for a carrier on the shared physical medium, if another machine is transmitting, a carrier is detected so the NIC waits until a carrier is not detected, then transmits
+    - if a collision is detected via CD, a jam signal is sent by all the devices which detect it, then a random backoff occurs (a period of time where no device send traffic, then sends), if another collision is detected a greater backoff period is tried,...
+  - suppose devices are connected to a hub
+    - _hubs are L1 devices_ (multi-port repeatee - they receive a frame and send it to all over ports)
+    - can result in a lot of collisions which need to be sorted out by L2
+  - _switches are L2 devices_
+    - switches understand L2
+    - switches maintain a MAC address table
+    - sends frames to the correct port which is connected to the device with the dst MAC addr
+    - each port is a separate collision domain
+  - note that L2 has no visibility into L1, it only sees itself talking via L2 to the remote host (abstraction, only see your layer)
+  - web browser (L7) only sees that it's talking to a web server at L7
+  - 
 
 ```
 +-------------------+--------------------------------------------------------------+-----------------------+
