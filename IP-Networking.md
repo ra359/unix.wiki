@@ -27,8 +27,7 @@
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 3 | Network      | PDU=packets; IP addressing, routing                               |
 +---------+--------------+-------------------------------------------------------------------+
-| Layer 2 | Data Link    | PDU=frames; MAC addressing; Ethernet, Bluetooth, WiFi (802.11),   |
-|         |              | PPP, Frame Relay,Token Ring, FDDI                                 |
+| Layer 2 | Data Link    | PDU=frames; MAC addresses                                         |
 +---------+--------------+-------------------------------------------------------------------+
 | Layer 1 | Physical     | NIC card, cabling, WiFi card, WAP,...                             |
 +---------+--------------+-------------------------------------------------------------------+
@@ -84,28 +83,34 @@ Where PDU is Protocol Data Unit for the layer.
 
 ### Layer 2 - Data Link
   - requires a functional L1 network
-  - operates over different type of L1 networks, provides the same capabilities over copper/fiber/wifi
-  - data link protocols include Ethernet (copper/fiber IEEE 802.3), WiFi (IEEE 802.11), ATM, and Frame Relay
-  - we will focus on Ethernet (there are other protocols/standards in L2)
+  - operates over different type of L1 networks- provides the same capabilities over copper/fiber/wifi
+  - data link protocols include
+    - Ethernet (copper/fiber IEEE 802.3)
+    - WiFi (IEEE 802.11)
+    - ATM
+    - Frame Relay
+  - we focus on Ethernet (there are other protocols/standards in L2)
   - Ethernet primarily operates at L2. Its physical signaling - cables, electrical or optical signals, and connectors - are L1
   - LTE (cell phone) has components in L1, L2 and L3.
   - L2 uses _FRAMES_ - format for sending data over a L2 network
-  - L2 also uses MAC addresses - unique 48-bit hardware value for each device on a network
-    - not assigned by software, they are assigned by the manufacturer of the NIC
-    - first 24 bits are the OUI: Organizationally Unique Identifier
-    - second 24 bits: NIC-specific, makes MAC addr globally unique
+  - L2 also uses MAC addresses
+    - unique 48-bit hardware value for each device on a network
+    - not assigned by software, assigned by the hardware manufacturer of the NIC
+    - MAC has (2) parts
+      - 1st 24 bits are the OUI: Organizationally Unique Identifier
+      - 2nd 24 bits: NIC-specific, combined with OUI makes MAC addr globally unique
   - each L2 ethernet frame is transmitted to the shared physical medium by L1 (L1 converts the data to voltages, RF or light)
-  - L2 provides frames, L1 handles physical transmittion and reception
-  - An ethernet frame structure:
+  - L2 provides frames, L1 handles the physical transmittion and reception on the shared medium
+  - Ethernet frame structure:
     1. Preamble: synchronization signal; a 7-byte field consisting of alternating 1s and 0s (10101010 pattern repeated). It serves as a wake-up call for receiving devices, alerting them that a frame is about to arrive.
 ```10101010 10101010 10101010 10101010 10101010 10101010 10101010```
     2. SFD: marks the start of a frame; 1-byte field with the pattern ```10101011```. Notice the last two bits are 11 instead of 10—this breaks the pattern and signals "the actual frame starts now!"
        - the Preamble and SFD total 8 bytes and are sometimes considered part of the physical layer rather than the frame itself
-    3. Destination MAC addr: recipient's addr
-    4. Source MAC addr:  sender's addr
-    5. Type/Lengh: Protocol type or data length
-    6. Data/Payload: actual data being transmitted
-    7. Frame Check Sequence (FCS): CRC error detection code (checksum)
+    3. Destination MAC addr: recipient's addr (FF:FF:FF:FF:FF:FF to send to all devices on a network or _broadcast_)
+    4. Source MAC addr:  sender's addr, address of device sending the frame
+    5. Type/Lengh: Protocol type (2 bytes) - which L3 protocol is putting its data inside the frame (usually IP protocol)
+    6. Data/Payload: 46-1500 bytes; encapsulated data transmitted by the L3 protocol (usually an IP packet)
+    7. Frame Check Sequence (FCS): used to identify errors in a frame; CRC error detection code (checksum)
 
 ```
 +-------------------+--------------------------------------------------------------+-----------------------+
@@ -113,6 +118,8 @@ Where PDU is Protocol Data Unit for the layer.
 +----------+--------+-------------+---------+---------+------------------+---------+-----------------------+
 | Preamble |   SFD  |   MAC Dst   | MAC Src | Eth Type| Data and padding |   FCS   | Interpacket Gap (IPG) |
 | 7 bytes  | 1 byte |   6 bytes   | 6 bytes | 2 bytes |   46-1500 bytes  | 4 bytes |       12 bytes        |
++----------+--------+-------------+---------+---------+------------------+---------+-----------------------+
+|                   |           MAC Header            |                                                    |
 +----------+--------+-------------+---------+---------+------------------+---------+-----------------------+
 |                                   Layer 1 Ethernet Frame                                                 |
 +-------------------+--------------------------------------------------------------+-----------------------+
