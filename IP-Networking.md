@@ -187,6 +187,8 @@ Where PDU is Protocol Data Unit for the layer.
       - everything is re-transmitted to everything, even collisions (L1 has one broadcast and one collision domain)
       - do not scale well
     - for L1 to be useful we need to L2
+  - L1 offers _no_ media access control, L1 transmits any data it rcvs on to the physical medium
+    - if both systems send data at the same time, results in a _collision_, signal gets corrupted - this problem is solved by L2
 
 ### tcpdump notes
   - The preamble and the 8-bit Start Frame Delimiter (SFD) are stripped away at the physical layer by the Network Interface Card (NIC) hardware before the frame is ever passed up to the operating system's kernel or packet capture libraries like libpcap (which tcpdump uses).
