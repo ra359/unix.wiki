@@ -82,7 +82,7 @@ Where PDU is Protocol Data Unit for the layer.
   - The IP header generated at L3 encapsulates the data layer that came from the 4 layers above (including TCP or UDP headers) and sends it to L2
 
 ### Layer 2 - Data Link
-  - requires a functional L1 network
+  - requires a functional L1 network - NICs and a shared medium
   - operates over different type of L1 networks- provides the same capabilities over copper/fiber/wifi
   - data link protocols include
     - Ethernet (copper/fiber IEEE 802.3)
@@ -111,6 +111,8 @@ Where PDU is Protocol Data Unit for the layer.
     5. Type/Lengh: Protocol type (2 bytes) - which L3 protocol is putting its data inside the frame (usually IP protocol)
     6. Data/Payload: 46-1500 bytes; encapsulated data transmitted by the L3 protocol (usually an IP packet)
     7. Frame Check Sequence (FCS): used to identify errors in a frame; CRC error detection code (checksum)
+  - CMSA/CD: Carrier Sense Multiple Access with Collision Detection
+    - NIC checks for a carrier on the shared physical medium, if another machine is transmitting, a carrier is detected so the NIC waits until a carrier is not detected, then transmits
 
 ```
 +-------------------+--------------------------------------------------------------+-----------------------+
@@ -124,6 +126,8 @@ Where PDU is Protocol Data Unit for the layer.
 |                                   Layer 1 Ethernet Frame                                                 |
 +-------------------+--------------------------------------------------------------+-----------------------+
 ```
+  - 
+
 
 
   - transfers data between nodes on a physical network link
