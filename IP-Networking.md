@@ -87,10 +87,9 @@ Where PDU is Protocol Data Unit for the layer.
   - data link protocols include
     - Ethernet (copper/fiber IEEE 802.3)
     - WiFi (IEEE 802.11)
-    - ATM
-    - Frame Relay
+    - other protocols: ATM, Frame Relay, FDDI, Token Ring, PPP, HDCL
   - we focus on Ethernet (there are other protocols/standards in L2)
-  - Ethernet primarily operates at L2. Its physical signaling - cables, electrical or optical signals, and connectors - are L1
+  - Ethernet primarily operates at L2. Its physical signaling (cables, electrical or optical signals, and connectors) are L1
   - LTE (cell phone) has components in L1, L2 and L3.
   - L2 uses _FRAMES_ - format for sending data over a L2 network
   - L2 also uses MAC addresses
