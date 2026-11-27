@@ -96,8 +96,8 @@ Where PDU is Protocol Data Unit for the layer.
     - unique 48-bit hardware value for each device on a network
     - not assigned by software, assigned by the hardware manufacturer of the NIC
     - MAC has (2) parts
-      - 1st 24 bits are the OUI: Organizationally Unique Identifier
-      - 2nd 24 bits: NIC-specific, combined with OUI makes MAC addr globally unique
+      - 1st 24 bits are the _block ID_ or _OUI_: Organizationally Unique Identifier (identifies manufacturer)
+      - 2nd 24 bits: _device ID_ which is NIC-specific, combined with OUI makes MAC addr globally unique
   - each L2 ethernet frame is transmitted to the shared physical medium by L1 (L1 converts the data to voltages, RF or light)
   - L2 provides frames, L1 handles the physical transmittion and reception on the shared medium
   - Ethernet frame structure:
